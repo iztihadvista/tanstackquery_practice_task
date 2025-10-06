@@ -1,0 +1,14 @@
+{
+  "posts": [
+    {
+      "id": "7994f7c4-9c5d-4273-8321-1c30bbe37fd9",
+      "title": "practice",
+      "body": "practive tanstack"
+    },
+    {
+      "id": "7e4177bb-8f8a-4ced-be02-69c9b2e60d9e",
+      "title": "todays task ",
+      "body": "task about learning query using tansstack "
+    }
+  ]
+}
